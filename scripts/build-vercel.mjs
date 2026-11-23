@@ -3,6 +3,7 @@ import { catalogWithSpellIcons, files } from '../frontend/server.mjs';
 
 const output = new URL('../dist/vercel/', import.meta.url);
 await mkdir(new URL('spell-icons/', output), { recursive: true });
+await mkdir(new URL('fonts/', output), { recursive: true });
 const assets = new Set([...files.values()].map(([name]) => name));
 const frontend = new URL('../frontend/', import.meta.url);
 const { illustratedCatalog, spellAssets } = catalogWithSpellIcons(['./spell-icons/']);

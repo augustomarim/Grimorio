@@ -1,0 +1,45 @@
+GRIMÓRIO — PROTÓTIPO DE CRIAÇÃO V2
+
+COMO INSTALAR
+1. Extraia o ZIP inteiro em uma pasta. Não abra só o manifesto dentro do ZIP.
+2. Mantenha manifest.json, code.js e ui.html juntos nessa pasta.
+3. No Figma Desktop, abra seu arquivo de design.
+4. Menu Figma > Plugins > Development > Import plugin from manifest…
+5. Selecione o manifest.json desta pasta.
+6. Plugins > Development > Grimório — Protótipo de criação v2.
+7. Marque as versões desejadas e clique em Criar protótipo.
+8. Feche a janela do plugin quando concluir. Selecione a primeira tela e use Present/Apresentar.
+
+Não precisa publicar o plugin, instalar dependências nem ter servidor ligado.
+Se importou uma versão anterior, este tem outro nome e identificador.
+Ao executar novamente, seleciona a proposta existente sem duplicar.
+Para gerar uma nova proposta depois de alterações no plugin, apague apenas
+o quadro "Grimório · Criação v2 · Proposta" criado por ele.
+Se ocorrer um erro durante a geração, desfaça a execução antes de tentar novamente.
+
+O QUE ELE GERA
+- Seis etapas de criação em desktop claro, desktop escuro e mobile escuro.
+- Navegação entre etapas, incluindo voltar e continuar.
+- Telas demonstrativas de espécie, antecedente, talento com escolhas aninhadas,
+  seleção de magias, escolha de nível e conclusão.
+- Biblioteca com botões reutilizados por instâncias, opções com cinco estados,
+  cores semânticas com modos claro/escuro e exemplos de erro/busca vazia/carregamento.
+- Ícones SVG existentes do projeto, sem geração por IA e sem acesso à internet.
+
+LIMITES DESTA ENTREGA
+É uma proposta de interface da criação, não uma cópia exata do site.
+As opções e resultados são demonstrativos: botões navegam entre telas prontas,
+não executam regras de D&D nem persistem os dados do personagem.
+Não inclui ainda o redesenho do hub, compêndio, conta, administração e ficha jogável.
+Usa a página atual para não ultrapassar limites de páginas do plano gratuito.
+Não apaga nem modifica as telas anteriores.
+As fontes usam Inter e Noto Serif; há fallback caso indisponíveis.
+
+VALIDAÇÃO
+O código foi verificado localmente quanto a sintaxe, geração de telas,
+conexões e limites dos quadros. Não foi executado no seu Figma nesta entrega.
+A revisão visual final deve acontecer depois da importação.
+
+CRÉDITOS
+Ícones existentes do Grimório: Game-icons.net, licença CC BY 3.0.
+Veja game-icons-credits.txt para autores e links originais.

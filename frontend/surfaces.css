@@ -1,0 +1,317 @@
+@font-face {
+  font-family: 'El Messiri';
+  src: url('/fonts/el-messiri-variable.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --font-display: 'El Messiri', Georgia, serif;
+  /* Compensa a posição visual das letras em relação ao centro dos ícones. */
+  --icon-optical-offset: -0.1em;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.brand,
+.hub-home :is(h1, h2, h3),
+.wiki-character-article > .wiki-article-header h2,
+.wiki-reference > .wiki-article-header h2,
+.builder-choice-card > h3,
+.button,
+.navigation-row,
+.hub-nav a,
+.wiki-result-content > strong,
+.public-spell-card strong,
+.picker-row-title,
+.choice legend {
+  font-family: var(--font-display);
+}
+
+/* El Messiri has different metrics from both Georgia and system-ui. Use
+   consistent line boxes; keep multi-line labels free to grow. */
+:is(h1, h2, h3, h4, h5) {
+  line-height: 1.3;
+  font-weight: 700;
+  text-wrap: pretty;
+}
+
+.button,
+.public-feature-link,
+.spell-filter-option {
+  line-height: 1.4;
+  min-height: 2.75rem;
+  padding-block: 0.5rem;
+  white-space: normal;
+  text-align: center;
+}
+
+.button {
+  font-size: 0.95rem;
+}
+
+.navigation-row,
+.picker-row-title,
+.builder-choice-card > h3 {
+  line-height: 1.4;
+}
+
+.navigation-row {
+  min-height: 2.75rem;
+}
+
+.navigation-row > :last-child,
+.icon-label > .game-icon,
+.button > .game-icon {
+  align-self: center;
+}
+
+.game-icon {
+  vertical-align: middle;
+}
+
+/* O texto fica visualmente mais baixo em relação ao ícone sem deslocar
+   a linha inteira ou alterar a área clicável dos botões. */
+.icon-label > .game-icon,
+.button > .game-icon,
+.navigation-row > .game-icon {
+  translate: 0 var(--icon-optical-offset);
+}
+
+/* Cards dos seis atributos no hub: título, valor e modificador ao centro. */
+.scores.hub-scores > div {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.3rem;
+  min-height: 6.75rem;
+  text-align: center;
+}
+
+.scores.hub-scores dt {
+  justify-content: center;
+}
+
+.scores.hub-scores dd {
+  margin: 0;
+  text-align: center;
+}
+
+.scores.hub-scores dd > small {
+  margin-block-start: 0.2rem;
+}
+
+.tag {
+  line-height: 1.45;
+  padding-block: 0.2rem;
+}
+
+.brand {
+  line-height: 1.3;
+}
+
+.builder-choice-card > h3 {
+  font-size: 1rem;
+}
+
+.sheet-scores dd,
+.builder-score-value,
+.score-options span,
+.score-stepper,
+.facts dd {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.sheet-scores dd,
+.builder-score-value {
+  line-height: 1.3;
+}
+
+.public-spell-title-group h2,
+.wiki-spell-article > .wiki-article-header h2 {
+  line-height: 1.3;
+}
+
+.wiki-spell-school {
+  line-height: 1.45;
+  font-style: normal;
+}
+
+:is(.wiki-character-intro, .wiki-spell-prose) > .rules-prose:first-child > p:first-child {
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+:is(.wiki-character-intro, .wiki-spell-prose)
+  > .rules-prose:first-child
+  > p:first-child::first-letter {
+  font-size: 3.1em;
+  line-height: 1;
+  margin-block-start: 0;
+}
+
+/* Flat surfaces reuse the existing palette. Keep structural dividers, field
+   boundaries, focus rings and semantic selection/error indicators distinct. */
+.panel,
+.combat-columns .play-panel,
+.header-menu-panel,
+.hub-sidebar > .hub-nav {
+  border-color: transparent;
+  background: var(--surface);
+  border-radius: 8px;
+}
+
+.play-panel {
+  border-color: transparent;
+}
+
+.hub-hero {
+  border-color: transparent;
+}
+
+.sheet-spell-controls,
+.gallery-empty,
+.public-attributes,
+.casting-summary,
+.hub-vitals,
+.hub-skills,
+.builder-review-grid > .facts,
+.progression-level-header,
+.global-search-group,
+.choice,
+.entry {
+  border-color: transparent;
+  background: var(--soft-surface);
+  border-radius: 6px;
+}
+
+/* The page and panel fills carry the hierarchy instead of light outlines. */
+.scores > div,
+.score-pool li,
+.chips li {
+  border-color: transparent;
+  background: var(--tag-surface);
+}
+
+:is(.public-sheet, .session-screen) .sheet-vitals > div,
+:is(.public-sheet, .session-screen) .sheet-saving-throws .facts > div,
+:is(.public-sheet, .session-screen) .session-reference > section .facts > div {
+  border-color: transparent;
+  background: var(--soft-surface);
+}
+
+/* Preserve the existing class, ability and spell fills and text colors. */
+.builder-origin-grid .builder-origin-choice,
+.builder-fields .attribute-scores [data-ability]:not(.score-repeated),
+:is(.public-sheet, .session-screen) :is(.sheet-scores, .sheet-saving-throws .facts) > div,
+.public-feats > .wiki-result,
+:is(.public-sheet, .session-screen) .public-spell-card,
+.casting-slots li {
+  border-color: transparent;
+}
+
+.wiki-class-links .navigation-row,
+.game-emblem {
+  border-color: transparent;
+}
+
+.builder-origin-grid .builder-origin-choice:hover,
+:is(.public-sheet, .session-screen)
+  :is(.public-feats > .wiki-result, .public-spell-card):hover {
+  border-color: transparent;
+  background: color-mix(in srgb, var(--article-color, var(--accent)) 15%, var(--surface));
+}
+
+.builder-inline-choice {
+  border-color: transparent;
+  background: var(--tag-surface);
+}
+
+.builder-inline-choice:has(input:checked) {
+  border-color: transparent;
+  background: color-mix(in srgb, var(--article-color, var(--selected-edge)) 12%, var(--surface));
+}
+
+.button {
+  border-color: transparent;
+  border-radius: 6px;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.button.secondary {
+  background: var(--tag-surface);
+}
+
+.button.secondary:hover {
+  background: var(--accent-soft);
+}
+
+.hub-hero .button.secondary,
+:root[data-theme='dark'] .hub-hero .button.secondary {
+  border-color: transparent;
+  background: var(--surface);
+}
+
+.hub-hero .button.secondary:hover,
+:root[data-theme='dark'] .hub-hero .button.secondary:hover {
+  background: var(--accent-soft);
+}
+
+/* Navigable rows keep their separators and full-row hit targets. */
+.button.navigation-row {
+  border-block-start-color: var(--line);
+  border-radius: 0;
+  background: transparent;
+}
+
+.button.navigation-row:hover {
+  background: var(--accent-soft);
+}
+
+.public-feature-link {
+  border-color: transparent;
+  background: var(--tag-surface);
+}
+
+.public-feature-link:hover {
+  border-color: transparent;
+  background: var(--accent-soft);
+}
+
+.picker-row:hover,
+.picker-row[aria-pressed='true'] {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.picker-row[data-selected='true'] {
+  border-color: transparent;
+  border-inline-start-color: var(--selected-edge);
+}
+
+.wiki-character-article > .wiki-article-header,
+.wiki-reference > .wiki-article-header {
+  border-color: transparent;
+}
+
+/* Overlays are opaque; a shadow distinguishes their layer from the page. */
+.header-menu-panel,
+dialog:is(#public-spell-dialog, #delete-character-dialog, .admin-confirm) {
+  border-color: transparent;
+  background: var(--surface);
+}
+
+:is(.builder-origin-choice, .public-spell-card, .public-feature-link, .button):focus-visible {
+  outline: 2px solid var(--article-ink, var(--accent));
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}

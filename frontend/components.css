@@ -33,8 +33,7 @@
   --selected-border: #779581;
   --selected-edge: #386249;
   font:
-    15px/1.55 system-ui,
-    sans-serif;
+    16px/1.6 var(--font-display);
   color: var(--ink);
   background: var(--page);
 }
@@ -398,8 +397,7 @@ body:has(.session-screen) {
   color: var(--accent);
   background: var(--accent-soft);
   font:
-    700 1.55rem Georgia,
-    serif;
+    700 1.55rem var(--font-display);
 }
 .dice-calculation {
   color: var(--muted);
@@ -533,7 +531,7 @@ body {
 h1,
 h2,
 h3 {
-  font-family: Georgia, serif;
+  font-family: var(--font-display);
   line-height: 1.2;
 }
 h1 {
@@ -1473,7 +1471,7 @@ button.account-action {
 .hub-home h1,
 .hub-home h2,
 .hub-home h3 {
-  font-family: Georgia, serif;
+  font-family: var(--font-display);
 }
 .hub-home h2,
 .hub-home h3,
@@ -1720,8 +1718,7 @@ button.account-action {
   @apply inline-flex items-center;
   gap: 0.42em;
   font:
-    bold 1.65rem Georgia,
-    serif;
+    bold 1.65rem var(--font-display);
   color: var(--ink);
   text-decoration: none;
 }
@@ -2121,8 +2118,7 @@ small {
 .builder-choice-card > h3 {
   margin: 0;
   font:
-    700 0.95rem/1.3 system-ui,
-    sans-serif;
+    700 0.95rem/1.3 var(--font-display);
 }
 .builder-choice-card .builder-choice-meta {
   margin: 0;
@@ -2213,8 +2209,7 @@ small {
 .builder-score-value {
   color: var(--article-ink);
   font:
-    700 1.5rem Georgia,
-    serif;
+    700 1.5rem var(--font-display);
 }
 .builder-score-controls {
   @apply grid;
@@ -2329,14 +2324,12 @@ small {
 }
 .sheet-scores dd {
   font:
-    bold 1.35rem Georgia,
-    serif;
+    bold 1.35rem var(--font-display);
 }
 .scores small {
   @apply block;
   font:
-    0.84rem system-ui,
-    sans-serif;
+    0.84rem var(--font-display);
 }
 .score-options,
 .score-pool {
@@ -2598,8 +2591,7 @@ textarea {
 .wiki-reference > .wiki-article-header h2 {
   margin: 0;
   font:
-    700 clamp(1.7rem, 4vw, 2.6rem) Georgia,
-    serif;
+    700 clamp(1.7rem, 4vw, 2.6rem) var(--font-display);
 }
 .wiki-article {
   --article-ink: var(--accent);
@@ -2897,7 +2889,7 @@ textarea {
   justify-self: start;
   align-self: end;
   color: var(--spell-header-ink);
-  font-family: Georgia, serif;
+  font-family: var(--font-display);
   font-style: italic;
   margin: 0;
 }
@@ -2985,7 +2977,7 @@ textarea {
 :is(.wiki-character-intro, .wiki-spell-prose) > .rules-prose:first-child > p:first-child {
   display: flow-root;
   max-width: 72ch;
-  font-family: Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.08rem;
   line-height: 1.7;
 }

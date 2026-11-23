@@ -45,6 +45,8 @@ export const files = new Map([
   ['/glossary.js', ['glossary.js', 'text/javascript']],
   ['/pt-BR.json', ['pt-BR.json', 'application/json']],
   ['/tailwind.generated.css', ['tailwind.generated.css', 'text/css']],
+  ['/fonts/el-messiri-variable.ttf', ['fonts/el-messiri-variable.ttf', 'font/ttf']],
+  ['/fonts/el-messiri-OFL.txt', ['fonts/el-messiri-OFL.txt', 'text/plain']],
   ['/game-icons.svg', ['game-icons.svg', 'image/svg+xml']],
   ['/grimorio-dado.svg', ['grimorio-dado.svg', 'image/svg+xml']],
   ['/capa.png', ['capa.png', 'image/png']],

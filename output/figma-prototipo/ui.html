@@ -1,0 +1,9 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<style>body{font:14px/1.5 Inter,Arial,sans-serif;background:#171519;color:#f4e8d9;margin:24px}h1{font:700 24px Georgia,serif}p{color:#c3b5a7}label{display:block;margin:14px 0}button{width:100%;padding:13px;border:0;border-radius:6px;background:#f0ae91;color:#291c18;font-weight:700;cursor:pointer}button:disabled{opacity:.5}#status{white-space:pre-wrap;font-size:12px;margin-top:16px}small{color:#c3b5a7}</style>
+<h1>Grimório · Criação v2</h1><p>Protótipo editável para revisar o fluxo de criação. Acrescenta quadros na página atual, preservando o conteúdo existente.</p>
+<label><input id="dark" type="checkbox" checked> Versão escura</label>
+<label><input id="light" type="checkbox" checked> Versão clara</label>
+<label><input id="mobile" type="checkbox" checked> Versão mobile escura</label>
+<small>Inclui seis etapas conectadas por versão, escolhas aninhadas, biblioteca e estados de interface. Dados demonstrativos; não executa as regras do jogo.</small>
+<p><button id="run">Criar protótipo</button></p><div id="status" role="status"></div>
+<script>const run=document.getElementById('run'),status=document.getElementById('status');run.onclick=()=>{const modes=['dark','light','mobile'].filter(id=>document.getElementById(id).checked);if(!modes.length){status.textContent='Selecione pelo menos uma versão.';return}run.disabled=true;status.textContent='Preparando…';parent.postMessage({pluginMessage:{type:'run',modes}},'*')};onmessage=e=>{const m=e.data.pluginMessage;if(!m)return;status.textContent=m.text;if(m.done)run.disabled=false};</script></html>
